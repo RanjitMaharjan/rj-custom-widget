@@ -48,6 +48,15 @@ class Rj_Widget extends Widget_Base {
         ]
     );
 
+    $this->add_control(
+    'button_text',
+    [
+        'label' => 'Button Text',
+        'type' => Controls_Manager::TEXT,
+        'default' => 'Click Me',
+    ]
+);
+
     $this->end_controls_section();
 
     // Style Section
@@ -70,15 +79,6 @@ class Rj_Widget extends Widget_Base {
             ],
         ]
     );
-
-    $this->add_control(
-    'button_text',
-    [
-        'label' => 'Button Text',
-        'type' => Controls_Manager::TEXT,
-        'default' => 'Click Me',
-    ]
-);
 
     // Typography Control
     $this->add_group_control(
