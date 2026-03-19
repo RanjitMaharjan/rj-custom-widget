@@ -1,0 +1,163 @@
+:root {
+    --primary: #41C5B8;
+    --off-white: #FFF5EB;
+    --matt-black: #333333;
+    --white: #FFFFFF;
+    --black: #000000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Oswald", serif;
+    font-optical-sizing: auto;
+}
+
+h1 a,
+h2 a,
+h3 a,
+h4 a,
+h5 a,
+h6 a {
+    font-family: "Oswald", serif;
+    font-optical-sizing: auto;
+}
+
+h4,
+h4 a {
+    font-size: 22px;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a,
+span,
+strong,
+em,
+b,
+i,
+u,
+small,
+mark,
+label,
+input,
+textarea,
+select,
+button,
+blockquote,
+q,
+li,
+div {
+    font-family: "Telex", serif;
+    text-decoration: none;
+}
+
+ul,
+ol {
+    list-style: none;
+    font-family: "Telex", serif;
+    text-decoration: none;
+}
+
+.rj-custom-widget {
+    padding: 20px;
+    background: var(--off-white);
+    color: var(--matt-black);
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.rj-title {
+    font-size: 32px;
+    text-transform: uppercase;
+    position: relative;
+    width: fit-content;
+    cursor: pointer;
+    padding-bottom: 10px;
+}
+
+.rj-title::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    /* start at center */
+    transform: translateX(-50%) scaleX(0.5);
+    /* initially i want to show with exact half of its full length*/
+    transform-origin: center;
+    /* scale from center */
+    background-color: var(--black);
+    height: 5px;
+    width: 100%;
+    /* full width when scaled */
+    border-radius: 50px;
+    transition: all 0.3s ease-in-out;
+    /* smooth animation */
+
+}
+
+.rj-title:hover::after {
+    transform: translateX(-50%) scaleX(1);
+    /* expand to full width */
+}
+
+
+.rj-click-btn {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: var(--off-white);
+    /* border: none; */
+    color: var(--matt-black);
+    cursor: pointer;
+    border-radius: 20px;
+    font-weight: 700;
+    position: relative;
+    overflow: hidden;
+    z-index: 0;
+    /*it appears above other content .rj-click-btn: :after */
+    transition: all 0.3s ease-in-out;
+    /* smooth animation */
+}
+
+.rj-click-btn:hover {
+    color: var(--off-white);
+}
+
+.rj-click-btn::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    /* start at top 0 left 0 */
+    background-color: var(--matt-black);
+    height: 100%;
+    width: 5px;
+    border-radius: 50px;
+    transition: all 0.3s ease-in-out;
+    /* smooth animation */
+    z-index: -1;
+    /*it appears below other content .rj-click-btn */
+}
+
+.rj-click-btn:hover::after {
+    width: 100%;
+    /* expand to full width */
+}
